@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WaterLeakAI
 
 WaterLeakAI is a machine learning project focused on detecting and predicting water leak events from sensor or operational data.
@@ -191,3 +192,6 @@ Use real municipal sensor datasets.
 Add real-time IoT sensor integration.
 Develop GIS-based leak location visualization.
 Add predictive maintenance recommendations.
+=======
+# WaterLeakAI
+>>>>>>> 0650d02aa24058f23d3292c98f7cdb23b5fc80ac
